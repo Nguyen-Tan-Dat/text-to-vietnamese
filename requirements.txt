@@ -1,0 +1,4 @@
+vieneu>=3.0.12
+scipy>=1.10.0
+numpy>=1.24.0
+soundfile>=0.12.0

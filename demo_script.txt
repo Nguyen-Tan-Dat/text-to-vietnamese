@@ -1,0 +1,1 @@
+﻿Tôi yêu tiếng Việt. Đây là ứng dụng chuyển văn bản thành giọng nói. Nó hoàn toàn miễn phí và không cần token.

@@ -1,0 +1,1 @@
+Xin chào! Đây là bài kiểm tra cho ứng dụng chuyển văn bản thành tiếng nói VieNeu-TTS. Giọng nói này phải tự nhiên và mượt mà. Hy vọng bạn thích!
